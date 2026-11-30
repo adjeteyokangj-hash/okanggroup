@@ -3,17 +3,51 @@
   "outputDirectory": "dist",
   "framework": null,
   "rewrites": [
-    { "source": "/admin", "destination": "/admin/index.html" },
-    { "source": "/admin/", "destination": "/admin/index.html" },
-    { "source": "/admin/assets/:path*", "destination": "/admin/assets/:path*" },
-    { "source": "/admin/:path*", "destination": "/admin/index.html" }
+    {
+      "source": "/oware-world/privacy",
+      "destination": "/oware-world/privacy/index.html"
+    },
+    {
+      "source": "/oware-world/terms",
+      "destination": "/oware-world/terms/index.html"
+    },
+    {
+      "source": "/oware-world/delete-account",
+      "destination": "/oware-world/delete-account/index.html"
+    },
+    {
+      "source": "/oware-world/support",
+      "destination": "/oware-world/support/index.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/admin/index.html"
+    },
+    {
+      "source": "/admin/",
+      "destination": "/admin/index.html"
+    },
+    {
+      "source": "/admin/assets/:path*",
+      "destination": "/admin/assets/:path*"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/admin/index.html"
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
     }
   ]
